@@ -1,11 +1,11 @@
-# 👾 Pacman Game (Java Console)
+# Pacman Game (Java Console)
 
 A simple **Pacman-inspired console game** built in **Java** using **OOP principles** such as **abstraction, inheritance, and polymorphism**.  
 The game runs in the terminal and allows the player to control Pacman while avoiding ghosts.
 
 ---
 
-## ✨ Features
+## Features
 - **Pacman Movement**: Controlled via keyboard input (`U`, `D`, `L`, `R`, `Q`).
 - **Ghosts**: Random walkers that move unpredictably.
 - **Maze**: Walls (`#`), food (`.`), and open paths.
@@ -17,7 +17,7 @@ The game runs in the terminal and allows the player to control Pacman while avoi
 
 ---
 
-## 🎮 Controls
+## Controls
 - `U` → Move Up  
 - `D` → Move Down  
 - `L` → Move Left  
@@ -26,7 +26,7 @@ The game runs in the terminal and allows the player to control Pacman while avoi
 
 ---
 
-## 🛠️ Technologies Used
+## Technologies Used
 - **Java** (JDK 8+)
 - **Object-Oriented Programming**
   - Abstraction (`Walker` base class)
@@ -36,8 +36,16 @@ The game runs in the terminal and allows the player to control Pacman while avoi
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 - Install **Java JDK 8+**
 - Any IDE IntelliJ
+
+---
+
+## Future Improvements
+- Add multiple difficulty levels.
+- Implement smarter ghost AI.
+- Add power-ups (e.g., Pacman can eat ghosts).
+- Save high scores to a file.
